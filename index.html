@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fletes Nacionales México | Transporte de carga a todo el país</title>
+<meta name="description" content="Fletes y logística a todos los estados de México: camionetas, rabón, torton y tráileres plataforma, caja seca, lowboy y full. Oficinas en Querétaro, CDMX y Monterrey. Atención 24/7.">
+<meta name="theme-color" content="#0A1230">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:site_name" content="Fletes Nacionales México">
+<meta property="og:title" content="Fletes Nacionales México | Transporte de carga a todo el país">
+<meta property="og:description" content="Fletes nacionales y logística con unidades desde camioneta hasta tráiler full. Querétaro, CDMX y Monterrey. Atención 24/7.">
+<meta property="og:image" content="assets/img/006-whatsapp-image-20261201-193732.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Fletes Nacionales México">
+<meta name="twitter:description" content="Su carga llega a cualquier rincón de México. Atención 24/7.">
+<meta name="twitter:image" content="assets/img/006-whatsapp-image-20261201-193732.jpg">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<link rel="apple-touch-icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>
+/* Marca que hay JavaScript y arma una red de seguridad: si el script principal no arranca, todo queda visible */
+document.documentElement.classList.add('js');
+setTimeout(function(){ if(!window.__ok){ document.documentElement.classList.add('fail'); } }, 4200);
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Fletes Nacionales México",
+  "description": "Fletes nacionales y logística a todos los estados de México con camionetas, camiones rabón y torton, y tráileres plataforma, caja seca, lowboy y full.",
+  "telephone": "+528129175789",
+  "areaServed": { "@type": "Country", "name": "México" },
+  "openingHours": "Mo-Su 00:00-23:59",
+  "logo": "assets/logo.png",
+  "image": "assets/img/006-whatsapp-image-20261201-193732.jpg"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "¿A qué estados llegan?", "acceptedAnswer": { "@type": "Answer", "text": "A todos los estados de la República Mexicana." } },
+    { "@type": "Question", "name": "¿Atienden de noche o en fin de semana?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. Atendemos las 24 horas, los 7 días de la semana." } },
+    { "@type": "Question", "name": "¿Qué unidades manejan?", "acceptedAnswer": { "@type": "Answer", "text": "Camionetas Nissan, Sprinter y de 3.5 toneladas; camiones rabón y torton; y tráileres de plataforma, caja seca, lowboy y full." } },
+    { "@type": "Question", "name": "¿Dónde están sus oficinas?", "acceptedAnswer": { "@type": "Answer", "text": "En Querétaro, Ciudad de México y Monterrey." } },
+    { "@type": "Question", "name": "¿Cómo pido una cotización?", "acceptedAnswer": { "@type": "Answer", "text": "Escríbanos por WhatsApp o use el formulario: con origen, destino y tipo de carga armamos su cotización." } },
+    { "@type": "Question", "name": "¿Y si no sé qué unidad necesito?", "acceptedAnswer": { "@type": "Answer", "text": "Cuéntenos qué va a mover y le recomendamos la unidad que conviene." } }
+  ]
+}
+</script>
+<script src="script.js" defer></script>
+</head>
+<body>
+
+<!-- ============ SÍMBOLOS SVG COMPARTIDOS ============ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <!-- Camión de perfil (icono) -->
+    <symbol id="i-truck" viewBox="0 0 48 24">
+      <rect x="1" y="3" width="28" height="14" rx="2" fill="currentColor"/>
+      <path d="M31 7h7.5l5.5 5.5V17H31z" fill="currentColor"/>
+      <path d="M35 9.5h3l3 3h-6z" fill="#0A1230" opacity=".55"/>
+      <circle cx="10" cy="19" r="3.6" fill="currentColor" stroke="#0A1230" stroke-width="1.6"/>
+      <circle cx="37" cy="19" r="3.6" fill="currentColor" stroke="#0A1230" stroke-width="1.6"/>
+    </symbol>
+    <!-- Rueda de plano técnico con rayos que giran sin parar -->
+    <g id="wh">
+      <circle r="12"/><circle r="4.5"/>
+      <g class="sp"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="2.6s" repeatCount="indefinite"/>
+        <path d="M0-12V12M-12 0H12M-8.5-8.5L8.5 8.5M-8.5 8.5L8.5-8.5" stroke-width=".8"/></g>
+    </g>
+    <!-- Contorno de México (lo rellena script.js) -->
+    <path id="mx-outline" d=""/>
+  </defs>
+</svg>
+
+<!-- ============ CARGADOR ============ -->
+<div id="loader" aria-hidden="true">
+  <div class="ld__a"></div><div class="ld__b"></div>
+  <div class="ld__c">
+    <div class="ld__logo">
+      <svg class="ld__rings" viewBox="0 0 220 220" fill="none">
+        <g class="r1"><circle cx="110" cy="110" r="104" pathLength="1"/></g>
+        <g class="r2"><circle cx="110" cy="110" r="92" pathLength="1"/></g>
+      </svg>
+      <span class="seal seal--ld"><img src="assets/logo.png" alt="" width="120" height="120"></span>
+    </div>
+    <div class="ld__road"><i></i><svg class="ld__truck" viewBox="0 0 48 24"><use href="#i-truck"/></svg></div>
+    <p class="ld__txt mono">DESPACHANDO RUTA… <b id="ldPct">0</b> %</p>
+  </div>
+</div>
+
+<div id="progress" aria-hidden="true"></div>
+<div id="cursor" aria-hidden="true"><span>VER</span></div>
+
+<!-- ============ ENCABEZADO ============ -->
+<header class="hdr" id="hdr">
+  <div class="hdr__in wrap">
+    <a class="brand" href="#inicio" aria-label="Fletes Nacionales México, ir al inicio">
+      <span class="seal seal--sm"><img src="assets/logo.png" alt="Logotipo de Fletes Nacionales México" width="44" height="44"></span>
+      <span class="brand__t"><strong>FLETES NACIONALES</strong><em class="mono">MÉXICO</em></span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#ruta">Ruta</a><a href="#servicios">Servicios</a><a href="#flota">Flota</a><a href="#oficinas">Oficinas</a><a href="#preguntas">Preguntas</a>
+    </nav>
+    <a class="btn btn--gold btn--sm hdr__cta mag" data-wa="Hola, quiero cotizar un flete." href="tel:+528129175789"><span>Cotizar mi flete</span></a>
+    <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+  </div>
+</header>
+<div class="menu" id="menu" aria-hidden="true">
+  <nav aria-label="Menú móvil">
+    <a href="#ruta" style="--i:0">La ruta</a>
+    <a href="#servicios" style="--i:1">Servicios</a>
+    <a href="#flota" style="--i:2">Flota</a>
+    <a href="#oficinas" style="--i:3">Oficinas</a>
+    <a href="#cotizar" style="--i:4">Cotizar</a>
+    <a href="#preguntas" style="--i:5">Preguntas</a>
+  </nav>
+  <a class="btn btn--wa" data-wa="Hola, quiero cotizar un flete." href="tel:+528129175789" style="--i:6"><span>Escribir por WhatsApp</span></a>
+</div>
+
+<main id="top">
+
+<!-- ============ 1. HERO ============ -->
+<section class="hero" id="inicio" aria-labelledby="h1">
+  <div class="hero__bg" aria-hidden="true"></div>
+  <div class="wrap hero__grid">
+    <div class="hero__txt">
+      <p class="eyebrow mono reveal" data-hero><i class="live"></i>LOGÍSTICA · TRANSPORTE · DISTRIBUCIÓN <span class="eyebrow__on">EN LÍNEA 24/7</span></p>
+      <h1 id="h1" class="hl">
+        <span class="ln"><span>Su carga llega</span></span>
+        <span class="ln"><span>a cualquier rincón</span></span>
+        <span class="ln"><span>de <em class="shine">México.</em></span></span>
+      </h1>
+      <p class="lead reveal" data-hero style="--d:.35s">Fletes nacionales y logística con unidades desde camioneta hasta tráiler full. Oficinas en Querétaro, Ciudad de México y Monterrey. Atención las 24 horas.</p>
+      <div class="cta-row reveal" data-hero style="--d:.5s">
+        <a class="btn btn--gold btn--lg mag" data-wa="Hola, quiero cotizar un flete." href="tel:+528129175789"><span>Quiero cotizar mi flete</span><svg class="arr" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn--ghost btn--lg" href="#flota"><span>Ver las unidades</span></a>
+      </div>
+      <ul class="stats reveal" data-hero style="--d:.65s">
+        <li><span class="stat__n"><span data-count="24">24</span>/7</span><span class="stat__l mono">atención</span></li>
+        <li><span class="stat__n"><span data-count="32">32</span></span><span class="stat__l mono">estados</span></li>
+        <li><span class="stat__n"><span data-count="3">3</span></span><span class="stat__l mono">oficinas</span></li>
+      </ul>
+    </div>
+    <div class="hero__map reveal reveal--scale" data-hero style="--d:.2s">
+      <canvas id="heroMap" aria-hidden="true"></canvas>
+      <div class="hud" aria-hidden="true"><span class="hud__t mono"><i class="live"></i>RADAR DE RUTAS</span><span class="hud__r" id="hudRoute">Monterrey → Ciudad de México</span></div>
+    </div>
+  </div>
+  <div class="hero__arc" aria-hidden="true">
+    <svg viewBox="0 0 1200 130" preserveAspectRatio="none">
+      <defs><linearGradient id="tri" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#1E9D55"/><stop offset=".33" stop-color="#1E9D55"/><stop offset=".34" stop-color="#F7F3EA"/><stop offset=".66" stop-color="#F7F3EA"/><stop offset=".67" stop-color="#D8282F"/><stop offset="1" stop-color="#D8282F"/></linearGradient></defs>
+      <path id="arcPath" d="M0 120Q600 -40 1200 120" fill="none" stroke="url(#tri)" stroke-width="5" vector-effect="non-scaling-stroke"/>
+      <path d="M0 106Q600 -54 1200 106" fill="none" stroke="#D6A64A" stroke-width="1.5" stroke-dasharray="3 9" opacity=".7" vector-effect="non-scaling-stroke"/>
+      <g class="pin"><circle cx="180" cy="80" r="6"/><circle cx="480" cy="42" r="6" style="animation-delay:.6s"/><circle cx="780" cy="46" r="6" style="animation-delay:1.2s"/><circle cx="1050" cy="88" r="6" style="animation-delay:1.8s"/></g>
+      <g class="arc-truck" color="#EBCB85"><use href="#i-truck" x="-30" y="-26" width="60" height="30"/>
+        <animateMotion dur="14s" repeatCount="indefinite" rotate="auto" path="M0 108Q600 -52 1200 108"/></g>
+    </svg>
+    <a class="scrollhint mono" href="#cinta"><span>Desliza</span><i></i></a>
+  </div>
+</section>
+
+<!-- ============ 2. CINTA DE ESTADOS ============ -->
+<section class="cinta" id="cinta" aria-label="Cobertura: todos los estados de México">
+  <div class="mq mq--a"><div class="mq__track"><ul>
+    <li>Aguascalientes</li><li>Baja California</li><li>Baja California Sur</li><li>Campeche</li><li>Chiapas</li><li>Chihuahua</li><li>Ciudad de México</li><li>Coahuila</li><li>Colima</li><li>Durango</li><li>Guanajuato</li><li>Guerrero</li><li>Hidalgo</li><li>Jalisco</li><li>Estado de México</li><li>Michoacán</li><li>Morelos</li><li>Nayarit</li><li>Nuevo León</li><li>Oaxaca</li><li>Puebla</li><li>Querétaro</li><li>Quintana Roo</li><li>San Luis Potosí</li><li>Sinaloa</li><li>Sonora</li><li>Tabasco</li><li>Tamaulipas</li><li>Tlaxcala</li><li>Veracruz</li><li>Yucatán</li><li>Zacatecas</li>
+  </ul></div></div>
+  <div class="road" aria-hidden="true"></div>
+  <div class="mq mq--b"><div class="mq__track"><ul>
+    <li>Camioneta</li><li>Rabón</li><li>Torton</li><li>Plataforma</li><li>Caja seca</li><li>Lowboy</li><li>Full</li>
+  </ul></div></div>
+</section>
+
+<!-- ============ 3. MANIFIESTO ============ -->
+<section class="man light" id="nosotros" aria-labelledby="t-man">
+  <svg class="man__ring" viewBox="0 0 600 600" aria-hidden="true"><circle cx="300" cy="300" r="290"/><circle cx="300" cy="300" r="262"/></svg>
+  <svg class="man__arc" viewBox="0 0 1200 200" preserveAspectRatio="none" aria-hidden="true"><path d="M-20 180Q600 -80 1220 180" fill="none" stroke="url(#tri)" stroke-width="4" vector-effect="non-scaling-stroke"/></svg>
+  <div class="wrap man__in">
+    <p class="eyebrow mono reveal" id="t-man">01 · QUIÉNES SOMOS</p>
+    <p class="man__p" id="manP">Mueva lo que mueva y vaya a donde vaya, en México siempre hay una ruta. La nuestra empieza con una <b class="kw">unidad</b> del tamaño exacto de su carga, sigue con alguien <b class="kw">despierto</b> a cualquier hora y termina en el <b class="kw">estado</b> que usted elija.</p>
+    <ul class="man__cards">
+      <li class="reveal" style="--d:0s"><svg class="ico" viewBox="0 0 24 24"><path pathLength="1" d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Z"/><path pathLength="1" d="M12 7v5l3 2"/></svg><h3>Atención 24/7</h3><p>Todos los días, a cualquier hora.</p></li>
+      <li class="reveal" style="--d:.1s"><svg class="ico" viewBox="0 0 24 24"><path pathLength="1" d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21Z"/><path pathLength="1" d="M12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Z"/></svg><h3>Todos los estados</h3><p>Cobertura en toda la República.</p></li>
+      <li class="reveal" style="--d:.2s"><svg class="ico" viewBox="0 0 24 24"><path pathLength="1" d="M4 21V8l8-4 8 4v13M9 21v-6h6v6M8 11h1M15 11h1"/></svg><h3>Tres oficinas</h3><p>Querétaro, Ciudad de México y Monterrey.</p></li>
+    </ul>
+    <div class="reveal"><a class="btn btn--navy btn--lg mag" data-wa="Hola, quiero hablar de mi carga y cotizar un flete." href="tel:+528129175789"><span>Hablemos de mi carga</span><svg class="arr" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></div>
+  </div>
+</section>
+
+<!-- ============ 4. LA RUTA (escenario fijado) ============ -->
+<section class="ruta dark" id="ruta" data-scrub="ruta" aria-labelledby="t-ruta">
+  <div class="stage">
+    <div class="wrap ruta__grid">
+      <div class="ruta__info">
+        <p class="eyebrow mono">02 · LA RUTA</p>
+        <h2 id="t-ruta">Cuatro pasos entre su bodega y su destino.</h2>
+        <div class="steps" id="steps">
+          <article class="step is-on"><span class="step__n mono">PASO 01</span><h3>Nos cuenta qué mueve</h3><p>Origen, destino y tipo de carga. Un mensaje por WhatsApp basta.</p></article>
+          <article class="step"><span class="step__n mono">PASO 02</span><h3>Elegimos la unidad exacta</h3><p>De una camioneta a un tráiler full: la que le conviene a su carga.</p></article>
+          <article class="step"><span class="step__n mono">PASO 03</span><h3>Su carga sale a carretera</h3><p>Ruta armada desde las oficinas de Querétaro, Ciudad de México o Monterrey.</p></article>
+          <article class="step"><span class="step__n mono">PASO 04</span><h3>Llega al estado que usted eligió</h3><p>Los 32 estados están en el mapa. El suyo también.</p></article>
+        </div>
+        <div class="ruta__cta" id="rutaCta"><a class="btn btn--gold btn--lg mag" data-wa="Hola, estoy listo para enviar mi carga. ¿Me ayudan con una cotización?" href="tel:+528129175789"><span>Estoy listo: que salga mi carga</span><svg class="arr" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></div>
+      </div>
+      <div class="ruta__map">
+        <canvas id="rutaMap" aria-label="Mapa de México con una ruta de Monterrey a Mérida que se dibuja al hacer scroll" role="img"></canvas>
+        <div class="hud hud--map" aria-hidden="true"><span class="hud__t mono"><i class="live"></i>RUTA ACTIVA</span><span class="hud__r" id="rutaHud">MONTERREY → QUERÉTARO</span></div>
+        <div class="bignum" aria-hidden="true"><div class="bignum__col" id="bigNum"><span>01</span><span>02</span><span>03</span><span>04</span></div></div>
+        <div class="ticks" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 5. SERVICIOS (bento) ============ -->
+<section class="serv light" id="servicios" aria-labelledby="t-serv">
+  <div class="wrap">
+    <p class="eyebrow mono reveal">03 · SERVICIOS</p>
+    <h2 id="t-serv" class="reveal">Todo lo que se mueve en México, bajo un mismo despacho.</h2>
+    <div class="bento">
+      <article class="card card--a tilt reveal">
+        <svg class="routes-bg" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <path class="dash" d="M10 250C110 110 210 270 390 70"/><path class="dash" d="M10 170C130 60 230 200 390 150" style="animation-delay:-3s"/><path class="dash" d="M40 290C140 210 260 250 380 230" style="animation-delay:-6s"/>
+          <g class="pins"><circle cx="10" cy="250" r="5"/><circle cx="390" cy="70" r="5"/><circle cx="10" cy="170" r="5"/><circle cx="390" cy="150" r="5"/><circle cx="380" cy="230" r="5"/></g>
+        </svg>
+        <svg class="ico" viewBox="0 0 24 24"><path pathLength="1" d="M5 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4ZM19 9a2 2 0 1 0 0-4 2 2 0 0 0 0 4ZM7 17h6a3 3 0 0 0 0-6h-2a3 3 0 0 1 0-6h6"/></svg>
+        <p class="mono card__k">SERVICIO 01</p>
+        <h3>Fletes nacionales</h3>
+        <p>De Tijuana a Cancún y todo lo que hay en medio. Los 32 estados, una sola puerta de entrada.</p>
+      </article>
+      <article class="card card--b tilt reveal" style="--d:.08s">
+        <svg class="ico" viewBox="0 0 24 24"><path pathLength="1" d="M3 7l9-4 9 4-9 4-9-4ZM3 7v10l9 4 9-4V7M12 11v10"/></svg>
+        <p class="mono card__k">SERVICIO 02</p>
+        <h3>Logística y distribución</h3>
+        <p>Rutas de reparto armadas a la medida de su operación, para que su mercancía llegue donde la necesita.</p>
+      </article>
+      <article class="card card--c tilt reveal" style="--d:.16s">
+        <svg class="ico ico--trailer" viewBox="0 0 24 24"><path pathLength="1" d="M2 6h20v10H2zM6 6v10M10 6v10M14 6v10"/><circle cx="7" cy="19" r="2"><animateTransform attributeName="transform" type="rotate" from="0 7 19" to="360 7 19" dur="3s" repeatCount="indefinite"/></circle><circle cx="17" cy="19" r="2"/></svg>
+        <p class="mono card__k">SERVICIO 03</p>
+        <h3>Tráileres</h3>
+        <p>Plataforma, caja seca, lowboy y full. Para carga larga, protegida, pesada o de gran volumen.</p>
+      </article>
+      <article class="card card--d tilt reveal" style="--d:.08s">
+        <svg class="ico" viewBox="0 0 24 24"><path pathLength="1" d="M2 8h12v9H2zM14 11h4l3 3v3h-7"/><path pathLength="1" d="M8 19a2 2 0 1 1-4 0 2 2 0 0 1 4 0ZM19 19a2 2 0 1 1-4 0 2 2 0 0 1 4 0Z"/></svg>
+        <p class="mono card__k">SERVICIO 04</p>
+        <h3>Camionetas y camiones</h3>
+        <p>Nissan, Sprinter, camionetas de 3.5 t, rabón y torton.</p>
+      </article>
+      <article class="card card--e tilt reveal" style="--d:.16s">
+        <svg class="ico" viewBox="0 0 24 24"><path pathLength="1" d="M4 4v14h8M4 10h8l2-4M14 6v12M18 6v14M18 20h3"/></svg>
+        <p class="mono card__k">SERVICIO 05</p>
+        <h3>Maniobras de carga y descarga</h3>
+        <p>Montacargas y equipo telescópico para subir, bajar y acomodar su carga.</p>
+      </article>
+      <article class="card card--f tilt reveal" style="--d:.24s">
+        <svg class="clock" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="20" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M24 10v14" stroke="currentColor" stroke-width="3" stroke-linecap="round" class="hand"/><path d="M24 24l8 5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+        <p class="mono card__k">SERVICIO 06</p>
+        <h3>Atención 24/7</h3>
+        <p>A las 3 de la mañana también contestamos.</p>
+      </article>
+      <article class="card card--g reveal">
+        <div><h3>¿No sabe qué unidad necesita?</h3><p>Cuéntenos su carga y le decimos cuál conviene.</p></div>
+        <a class="btn btn--gold btn--lg mag" data-wa="Hola, no sé qué unidad necesito. ¿Me ayudan a elegir?" href="tel:+528129175789"><span>Ayúdenme a elegir</span><svg class="arr" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 6. FLOTA — PLANOS TÉCNICOS ============ -->
+<section class="flota" id="flota" data-scrub="flota" aria-labelledby="t-flota">
+  <div class="stage">
+    <div class="plano-bg" id="planoBg" aria-hidden="true"></div>
+    <div class="flota__head wrap">
+      <p class="eyebrow mono">04 · FLOTA</p>
+      <h2 id="t-flota">La unidad exacta para cada carga.</h2>
+      <div class="ruler" aria-hidden="true"><div class="ruler__ticks"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="ruler__bar" id="rulerBar"></div><span class="ruler__n mono" id="rulerN">01 / 09</span></div>
+    </div>
+    <div class="viewport" id="fleetVp">
+      <ul class="track" id="track">
+        <li class="unit" data-unit="Nissan">
+          <span class="unit__num" aria-hidden="true">01</span><span class="unit__tag mono">VAN LIGERA</span>
+          <svg class="plan" viewBox="0 0 360 140" role="img" aria-label="Plano técnico de una van Nissan">
+            <path class="d" pathLength="1" d="M8 120H352"/>
+            <path class="d" pathLength="1" d="M18 106V76Q18 68 26 66L60 52Q66 40 82 40H292Q304 40 304 52V106Z"/>
+            <path class="d" pathLength="1" d="M66 54L80 46H100V66H34"/>
+            <path class="d" pathLength="1" d="M104 44V104M104 78H300"/>
+            <path class="dim" d="M18 132H304M18 127V137M304 127V137"/>
+            <use href="#wh" transform="translate(66 108)"/><use href="#wh" transform="translate(250 108)"/>
+          </svg>
+          <h3>Nissan</h3><p>Van ligera para entregas ágiles y cargas pequeñas.</p>
+          <a class="unit__cta" data-wa="Hola, quiero cotizar un flete con unidad Nissan." href="tel:+528129175789">Cotizar esta unidad →</a>
+        </li>
+        <li class="unit" data-unit="Sprinter">
+          <span class="unit__num" aria-hidden="true">02</span><span class="unit__tag mono">VAN DE CARGA CERRADA</span>
+          <svg class="plan" viewBox="0 0 360 140" role="img" aria-label="Plano técnico de una van Sprinter">
+            <path class="d" pathLength="1" d="M8 120H352"/>
+            <path class="d" pathLength="1" d="M16 106V70Q16 62 24 60L54 46Q62 30 78 30H300Q312 30 312 42V106Z"/>
+            <path class="d" pathLength="1" d="M60 48L76 34H98V60H28"/>
+            <path class="d" pathLength="1" d="M102 34V104M102 62H306M102 84H306"/>
+            <path class="dim" d="M16 132H312M16 127V137M312 127V137"/>
+            <use href="#wh" transform="translate(62 108)"/><use href="#wh" transform="translate(256 108)"/>
+          </svg>
+          <h3>Sprinter</h3><p>Van de carga cerrada para distribución urbana y entre ciudades.</p>
+          <a class="unit__cta" data-wa="Hola, quiero cotizar un flete con unidad Sprinter." href="tel:+528129175789">Cotizar esta unidad →</a>
+        </li>
+        <li class="unit" data-unit="Camioneta 3.5 t">
+          <span class="unit__num" aria-hidden="true">03</span><span class="unit__tag mono">CAPACIDAD MEDIA</span>
+          <svg class="plan" viewBox="0 0 360 140" role="img" aria-label="Plano técnico de una camioneta de 3.5 toneladas">
+            <path class="d" pathLength="1" d="M8 120H352"/>
+            <path class="d" pathLength="1" d="M14 106V72Q14 64 22 62L48 46H92V106Z"/>
+            <path class="d" pathLength="1" d="M52 50H88V68H34"/>
+            <path class="d" pathLength="1" d="M100 106V34H318V106ZM92 98H100M100 94H318"/>
+            <path class="dim" d="M14 132H318M14 127V137M318 127V137"/>
+            <use href="#wh" transform="translate(56 108)"/><use href="#wh" transform="translate(262 108)"/>
+          </svg>
+          <h3>Camioneta 3.5 t</h3><p>Capacidad media para distribución y mudanzas de carga.</p>
+          <a class="unit__cta" data-wa="Hola, quiero cotizar un flete con camioneta de 3.5 toneladas." href="tel:+528129175789">Cotizar esta unidad →</a>
+        </li>
+        <li class="unit" data-unit="Rabón">
+          <span class="unit__num" aria-hidden="true">04</span><span class="unit__tag mono">DOS EJES</span>
+          <svg class="plan" viewBox="0 0 360 140" role="img" aria-label="Plano técnico de un camión rabón">
+            <path class="d" pathLength="1" d="M8 120H352"/>
+            <path class="d" pathLength="1" d="M10 106V70Q10 62 18 60L44 44H88V106Z"/>
+            <path class="d" pathLength="1" d="M48 48H84V66H30"/>
+            <path class="d" pathLength="1" d="M96 106V22H336V106ZM156 22V106M216 22V106M276 22V106"/>
+            <path class="dim" d="M10 132H336M10 127V137M336 127V137"/>
+            <use href="#wh" transform="translate(52 108)"/><use href="#wh" transform="translate(290 108)"/>
+          </svg>
+          <h3>Rabón</h3><p>Camión de dos ejes para cargas medianas entre estados.</p>
+          <a class="unit__cta" data-wa="Hola, quiero cotizar un flete con camión rabón." href="tel:+528129175789">Cotizar esta unidad →</a>
+        </li>
+        <li class="unit" data-unit="Torton">
+          <span class="unit__num" aria-hidden="true">05</span><span class="unit__tag mono">TRES EJES</span>
+          <svg class="plan" viewBox="0 0 360 140" role="img" aria-label="Plano técnico de un camión torton">
+            <path class="d" pathLength="1" d="M8 120H352"/>
+            <path class="d" pathLength="1" d="M8 106V72Q8 64 16 62L38 48H74V106Z"/>
+            <path class="d" pathLength="1" d="M42 52H70V68H24"/>
+            <path class="d" pathLength="1" d="M80 106V20H350V106ZM140 20V106M200 20V106M260 20V106M310 20V106"/>
+            <path class="dim" d="M8 132H350M8 127V137M350 127V137"/>
+            <use href="#wh" transform="translate(42 108)"/><use href="#wh" transform="translate(246 108)"/><use href="#wh" transform="translate(296 108)"/>
+          </svg>
+          <h3>Torton</h3><p>Camión de tres ejes para carga pesada y de volumen.</p>
+          <a class="unit__cta" data-wa="Hola, quiero cotizar un flete con camión torton." href="tel:+528129175789">Cotizar esta unidad →</a>
+        </li>
+        <li class="unit" data-unit="Tráiler plataforma">
+          <span class="unit__num" aria-hidden="true">06</span><span class="unit__tag mono">CAMA PLANA</span>
+          <svg class="plan" viewBox="0 0 360 140" role="img" aria-label="Plano técnico de un tráiler de plataforma">
+            <path class="d" pathLength="1" d="M8 120H352"/>
+            <path class="d" pathLength="1" d="M8 106V62Q8 54 16 52L40 38H78V106Z"/>
+            <path class="d" pathLength="1" d="M44 42H74V62H18"/>
+            <path class="d" pathLength="1" d="M78 98H350V106H78M96 98V90H350V98"/>
+            <path class="d" pathLength="1" d="M140 90V62H210V90M216 90V70H282V90M150 62V54H200V62"/>
+            <path class="dim" d="M8 132H350M8 127V137M350 127V137"/>
+            <use href="#wh" transform="translate(30 108)"/><use href="#wh" transform="translate(62 108)"/><use href="#wh" transform="translate(296 108)"/><use href="#wh" transform="translate(326 108)"/>
+          </svg>
+          <h3>Tráiler plataforma</h3><p>Cama plana para carga larga, maquinaria y materiales.</p>
+          <a class="unit__cta" data-wa="Hola, quiero cotizar un flete con tráiler de plataforma." href="tel:+528129175789">Cotizar esta unidad →</a>
+        </li>
+        <li class="unit" data-unit="Tráiler caja seca">
+          <span class="unit__num" aria-hidden="true">07</span><span class="unit__tag mono">CARGA PROTEGIDA</span>
+          <svg class="plan" viewBox="0 0 360 140" role="img" aria-label="Plano técnico de un tráiler de caja seca">
+            <path class="d" pathLength="1" d="M8 120H352"/>
+            <path class="d" pathLength="1" d="M8 106V62Q8 54 16 52L40 38H78V106Z"/>
+            <path class="d" pathLength="1" d="M44 42H74V62H18"/>
+            <path class="d" pathLength="1" d="M84 98V20H352V98ZM78 98H84"/>
+            <path class="d" pathLength="1" d="M128 20V98M172 20V98M216 20V98M260 20V98M304 20V98"/>
+            <path class="dim" d="M8 132H352M8 127V137M352 127V137"/>
+            <use href="#wh" transform="translate(30 108)"/><use href="#wh" transform="translate(62 108)"/><use href="#wh" transform="translate(296 108)"/><use href="#wh" transform="translate(326 108)"/>
+          </svg>
+          <h3>Tráiler caja seca</h3><p>Carga protegida de lluvia, polvo y miradas.</p>
+          <a class="unit__cta" data-wa="Hola, quiero cotizar un flete con tráiler de caja seca." href="tel:+528129175789">Cotizar esta unidad →</a>
+        </li>
+        <li class="unit" data-unit="Lowboy">
+          <span class="unit__num" aria-hidden="true">08</span><span class="unit__tag mono">CAMA BAJA</span>
+          <svg class="plan" viewBox="0 0 360 140" role="img" aria-label="Plano técnico de un tráiler lowboy con cuello de ganso">
+            <path class="d" pathLength="1" d="M8 120H352"/>
+            <path class="d" pathLength="1" d="M8 106V62Q8 54 16 52L40 38H78V106Z"/>
+            <path class="d" pathLength="1" d="M44 42H74V62H18"/>
+            <path class="d" pathLength="1" d="M78 92H108Q120 92 124 104V108H350V114H124"/>
+            <path class="d" pathLength="1" d="M168 108V78H232V108M178 78V62H214V78M232 94H282V108"/>
+            <path class="dim" d="M8 132H350M8 127V137M350 127V137"/>
+            <use href="#wh" transform="translate(30 108)"/><use href="#wh" transform="translate(62 108)"/>
+            <use href="#wh" transform="translate(272 112) scale(.67)"/><use href="#wh" transform="translate(298 112) scale(.67)"/><use href="#wh" transform="translate(324 112) scale(.67)"/>
+          </svg>
+          <h3>Lowboy</h3><p>Cama baja para maquinaria pesada y carga sobredimensionada.</p>
+          <a class="unit__cta" data-wa="Hola, quiero cotizar un flete con lowboy." href="tel:+528129175789">Cotizar esta unidad →</a>
+        </li>
+        <li class="unit" data-unit="Full">
+          <span class="unit__num" aria-hidden="true">09</span><span class="unit__tag mono">DOBLE REMOLQUE</span>
+          <svg class="plan" viewBox="0 0 360 140" role="img" aria-label="Plano técnico de un tractocamión full con doble remolque">
+            <path class="d" pathLength="1" d="M8 120H352"/>
+            <path class="d" pathLength="1" d="M8 106V62Q8 54 16 52L40 38H78V106Z"/>
+            <path class="d" pathLength="1" d="M44 42H74V62H18"/>
+            <path class="d" pathLength="1" d="M84 98V30H206V98ZM218 98V30H352V98ZM206 92H218M78 98H84"/>
+            <path class="d" pathLength="1" d="M124 30V98M164 30V98M258 30V98M304 30V98"/>
+            <path class="dim" d="M8 132H352M8 127V137M352 127V137"/>
+            <use href="#wh" transform="translate(30 108)"/><use href="#wh" transform="translate(62 108)"/><use href="#wh" transform="translate(166 108)"/><use href="#wh" transform="translate(192 108)"/><use href="#wh" transform="translate(300 108)"/><use href="#wh" transform="translate(328 108)"/>
+          </svg>
+          <h3>Full</h3><p>Doble remolque: máxima capacidad en una sola salida.</p>
+          <a class="unit__cta" data-wa="Hola, quiero cotizar un flete con tráiler full." href="tel:+528129175789">Cotizar esta unidad →</a>
+        </li>
+        <li class="unit unit--end">
+          <p class="eyebrow mono">TODA LA FLOTA, A SU SERVICIO</p>
+          <h3>Del rabón al full, una sola llamada.</h3>
+          <a class="btn btn--gold btn--lg mag" data-wa="Hola, quiero cotizar un flete y conocer qué unidades tienen disponibles." href="tel:+528129175789"><span>Quiero esta flota trabajando para mí</span><svg class="arr" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 7. UNIDADES REALES (foto que se abre) ============ -->
+<section class="uni" id="unidades" aria-labelledby="t-uni">
+  <div class="uni__pin" data-scrub="uni">
+    <div class="stage">
+      <div class="frame">
+        <div class="frame__img">
+          <img src="assets/img/006-whatsapp-image-20261201-193732.jpg" alt="Camión de caja blanca de perfil bajo un cielo azul" decoding="async">
+          <div class="frame__shade"></div>
+          <div class="frame__txt"><p class="mono">FOTO DE LA FLOTA EN OPERACIÓN</p><h2 id="t-uni">Unidades reales. Carga real.</h2></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="galeria light">
+    <div class="wrap">
+      <div class="gal-grid">
+        <figure class="gal g1 reveal"><button class="gal__btn" type="button" data-lb data-cursor="ver" aria-label="Ampliar foto: camioneta de caja larga de perfil"><span class="gal__in"><img src="assets/img/008-whatsapp-image-20261201-193734.jpg" alt="Camioneta de caja larga de perfil" loading="lazy" decoding="async" data-par=".06" style="object-position:50% 60%"></span><span class="tag mono">UNIDAD 01</span></button></figure>
+        <figure class="gal g2 reveal" style="--d:.1s"><button class="gal__btn" type="button" data-lb data-cursor="ver" aria-label="Ampliar foto: camión GMC de caja blanca"><span class="gal__in"><img src="assets/img/005-whatsapp-image-20261201-193732.jpg" alt="Camión GMC de caja blanca estacionado" loading="lazy" decoding="async" data-par=".09" style="object-position:55% 50%"></span><span class="tag mono">UNIDAD 02</span></button></figure>
+        <figure class="gal g3 reveal" style="--d:.2s"><button class="gal__btn" type="button" data-lb data-cursor="ver" aria-label="Ampliar foto: camión GMC de caja desde otro ángulo"><span class="gal__in"><img src="assets/img/012-whatsapp-image-20261201-193734.jpg" alt="Camión GMC de caja visto desde otro ángulo" loading="lazy" decoding="async" data-par=".05" style="object-position:30% 50%"></span><span class="tag mono">UNIDAD 03</span></button></figure>
+      </div>
+      <div class="gal-cta reveal"><a class="btn btn--navy btn--lg mag" data-wa="Hola, quiero una unidad así para mi carga. ¿Me cotizan?" href="tel:+528129175789"><span>Quiero una unidad así para mi carga</span><svg class="arr" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 8. MANIOBRAS (tarjetas apiladas) ============ -->
+<section class="mani light" id="maniobras" aria-labelledby="t-mani">
+  <div class="mani__road" aria-hidden="true"></div>
+  <div class="wrap mani__grid">
+    <div class="mani__txt">
+      <p class="eyebrow mono reveal">05 · MANIOBRAS</p>
+      <h2 id="t-mani" class="reveal">Donde hay carga, hay equipo para moverla.</h2>
+      <p class="lead reveal">Montacargas y equipo telescópico para subir, bajar y acomodar su carga sin improvisar.</p>
+      <div class="reveal"><a class="btn btn--navy btn--lg mag" data-wa="Hola, necesito apoyo con carga y descarga. ¿Me cotizan?" href="tel:+528129175789"><span>Necesito apoyo en mi maniobra</span><svg class="arr" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></div>
+    </div>
+    <div class="pile" id="pile">
+      <figure class="pcard"><img src="assets/img/007-whatsapp-image-20261201-193733.jpg" alt="Montacargas naranja maniobrando en un andén de carga" loading="lazy" decoding="async" style="object-position:40% 60%"><figcaption class="mono">MONTACARGAS · ANDÉN</figcaption></figure>
+      <figure class="pcard"><img src="assets/img/010-whatsapp-image-20261201-193734.jpg" alt="Montacargas dentro de una bodega con racks de almacenaje" loading="lazy" decoding="async" style="object-position:35% 55%"><figcaption class="mono">MONTACARGAS · BODEGA</figcaption></figure>
+      <figure class="pcard"><img src="assets/img/009-whatsapp-image-20261201-193734.jpg" alt="Manipulador telescópico naranja junto a una nave industrial" loading="lazy" decoding="async" style="object-position:45% 35%"><figcaption class="mono">MANIPULADOR TELESCÓPICO · PATIO</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 9. 24/7 + OFICINAS ============ -->
+<section class="ofi dark" id="oficinas" aria-labelledby="t-ofi">
+  <div class="ofi__bg" aria-hidden="true">
+    <svg class="ofi__ring" viewBox="0 0 600 600"><circle cx="300" cy="300" r="290"/><circle cx="300" cy="300" r="262"/></svg>
+    <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+  </div>
+  <div class="wrap ofi__grid">
+    <div class="ofi__l">
+      <p class="eyebrow mono reveal">06 · SIEMPRE DISPONIBLES</p>
+      <h2 id="t-ofi" class="reveal">Cuando usted descansa, la ruta sigue abierta.</h2>
+      <div class="clock24 reveal reveal--scale" role="img" aria-label="Reloj de 24 horas: atención las 24 horas, los 7 días de la semana">
+        <svg viewBox="0 0 400 400">
+          <circle class="c-ring" cx="200" cy="200" r="186"/>
+          <circle class="c-ticks" cx="200" cy="200" r="168" pathLength="24"/>
+          <circle class="c-sect" cx="200" cy="200" r="140" pathLength="24"/>
+          <circle class="c-in" cx="200" cy="200" r="112"/>
+          <g class="c-hand"><line x1="200" y1="200" x2="200" y2="40"/><circle cx="200" cy="40" r="7"/></g>
+          <text x="200" y="214" text-anchor="middle" class="c-big">24/7</text>
+          <text x="200" y="248" text-anchor="middle" class="c-sm">LAS 24 HORAS · LOS 7 DÍAS</text>
+        </svg>
+      </div>
+      <p class="reveal ofi__p">Escriba a cualquier hora y alguien le responde.</p>
+      <div class="reveal"><a class="btn btn--gold btn--lg mag" data-wa="Hola, necesito un flete y escribo fuera de horario de oficina." href="tel:+528129175789"><span>Escríbanos ahora, estamos despiertos</span><svg class="arr" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></div>
+    </div>
+    <div class="ofi__r">
+      <article class="office reveal reveal--right" style="--d:0s">
+        <svg class="mini" viewBox="0 0 100 64" aria-hidden="true"><use href="#mx-outline"/><circle class="m-dot" cx="56.6" cy="42.2" r="2.6"/><circle class="m-ring" cx="56.6" cy="42.2" r="2.6"/></svg>
+        <div><p class="mono">OFICINA</p><h3>Querétaro</h3><p>Pida la ubicación por WhatsApp.</p></div>
+      </article>
+      <article class="office reveal reveal--right" style="--d:.12s">
+        <svg class="mini" viewBox="0 0 100 64" aria-hidden="true"><use href="#mx-outline"/><circle class="m-dot" cx="60.5" cy="46.1" r="2.6"/><circle class="m-ring" cx="60.5" cy="46.1" r="2.6"/></svg>
+        <div><p class="mono">OFICINA</p><h3>Ciudad de México</h3><p>Pida la ubicación por WhatsApp.</p></div>
+      </article>
+      <article class="office reveal reveal--right" style="--d:.24s">
+        <svg class="mini" viewBox="0 0 100 64" aria-hidden="true"><use href="#mx-outline"/><circle class="m-dot" cx="56.8" cy="24.8" r="2.6"/><circle class="m-ring" cx="56.8" cy="24.8" r="2.6"/></svg>
+        <div><p class="mono">OFICINA</p><h3>Monterrey</h3><p>Pida la ubicación por WhatsApp.</p></div>
+      </article>
+      <p class="ofi__tel reveal"><span class="mono">TEL / WHATSAPP</span><a href="tel:+528129175789">81 2917 5789</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 10. COTIZADOR POR PASOS ============ -->
+<section class="cot light" id="cotizar" aria-labelledby="t-cot">
+  <div class="wrap">
+    <p class="eyebrow mono reveal">07 · COTIZAR</p>
+    <h2 id="t-cot" class="reveal">Cuéntenos qué mueve. Nosotros armamos la ruta.</h2>
+    <p class="lead reveal">Tres respuestas y su mensaje llega listo a nuestro WhatsApp.</p>
+    <div class="cot__grid">
+      <ul class="trust reveal">
+        <li><svg class="ico" viewBox="0 0 24 24"><path pathLength="1" d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Z"/><path pathLength="1" d="M12 7v5l3 2"/></svg><span><b>Atención 24/7</b><small>A cualquier hora</small></span></li>
+        <li><svg class="ico" viewBox="0 0 24 24"><path pathLength="1" d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21Z"/><path pathLength="1" d="M12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Z"/></svg><span><b>Todos los estados</b><small>Cobertura nacional</small></span></li>
+        <li><svg class="ico" viewBox="0 0 24 24"><path pathLength="1" d="M4 5h16v11H8l-4 4V5Z"/></svg><span><b>Respuesta por WhatsApp</b><small>Directo, sin vueltas</small></span></li>
+      </ul>
+      <div class="qcard reveal" style="--d:.1s">
+        <form id="qform" class="qform" novalidate aria-label="Solicitud de cotización por WhatsApp">
+          <div class="qbar" aria-hidden="true">
+            <div class="qbar__road"><i class="qbar__fill" id="qFill"></i></div>
+            <span class="stop is-on">1</span><span class="stop">2</span><span class="stop">3</span>
+            <svg class="qbar__truck" id="qTruck" viewBox="0 0 48 24"><use href="#i-truck"/></svg>
+          </div>
+          <div class="qp active" data-step="1">
+            <h3>¿Qué unidad cree que necesita?</h3>
+            <fieldset class="chips"><legend class="sr">Tipo de unidad</legend>
+              <label class="chip"><input type="radio" name="unidad" value="Camioneta"><span>Camioneta</span></label>
+              <label class="chip"><input type="radio" name="unidad" value="Rabón"><span>Rabón</span></label>
+              <label class="chip"><input type="radio" name="unidad" value="Torton"><span>Torton</span></label>
+              <label class="chip"><input type="radio" name="unidad" value="Plataforma"><span>Plataforma</span></label>
+              <label class="chip"><input type="radio" name="unidad" value="Caja seca"><span>Caja seca</span></label>
+              <label class="chip"><input type="radio" name="unidad" value="Lowboy"><span>Lowboy</span></label>
+              <label class="chip"><input type="radio" name="unidad" value="Full"><span>Full</span></label>
+              <label class="chip"><input type="radio" name="unidad" value="No lo sé, necesito asesoría"><span>No lo sé, ayúdenme</span></label>
+            </fieldset>
+            <p class="err" data-err="unidad" aria-live="polite"></p>
+            <div class="qnav"><button type="button" class="btn btn--gold" data-next><span>Siguiente</span></button></div>
+          </div>
+          <div class="qp" data-step="2">
+            <h3>¿De dónde a dónde?</h3>
+            <div class="field"><label for="f-origen">Origen (ciudad o estado)</label><input id="f-origen" name="origen" list="estados" autocomplete="off" placeholder="Ej. Querétaro"><p class="err" data-err="origen" aria-live="polite"></p></div>
+            <div class="field"><label for="f-destino">Destino (ciudad o estado)</label><input id="f-destino" name="destino" list="estados" autocomplete="off" placeholder="Ej. Mérida, Yucatán"><p class="err" data-err="destino" aria-live="polite"></p></div>
+            <datalist id="estados"><option value="Aguascalientes"><option value="Baja California"><option value="Baja California Sur"><option value="Campeche"><option value="Chiapas"><option value="Chihuahua"><option value="Ciudad de México"><option value="Coahuila"><option value="Colima"><option value="Durango"><option value="Guanajuato"><option value="Guerrero"><option value="Hidalgo"><option value="Jalisco"><option value="Estado de México"><option value="Michoacán"><option value="Morelos"><option value="Nayarit"><option value="Nuevo León"><option value="Oaxaca"><option value="Puebla"><option value="Querétaro"><option value="Quintana Roo"><option value="San Luis Potosí"><option value="Sinaloa"><option value="Sonora"><option value="Tabasco"><option value="Tamaulipas"><option value="Tlaxcala"><option value="Veracruz"><option value="Yucatán"><option value="Zacatecas"></datalist>
+            <div class="qnav"><button type="button" class="btn btn--ghost-d" data-prev><span>Atrás</span></button><button type="button" class="btn btn--gold" data-next><span>Siguiente</span></button></div>
+          </div>
+          <div class="qp" data-step="3">
+            <h3>¿Quién es y qué lleva?</h3>
+            <div class="field"><label for="f-nombre">Su nombre</label><input id="f-nombre" name="nombre" autocomplete="name" placeholder="Nombre y apellido"><p class="err" data-err="nombre" aria-live="polite"></p></div>
+            <div class="field"><label for="f-carga">¿Qué va a mover?</label><textarea id="f-carga" name="carga" rows="3" placeholder="Tipo de carga, peso o volumen aproximado"></textarea><p class="err" data-err="carga" aria-live="polite"></p></div>
+            <div class="field"><label for="f-fecha">Fecha aproximada <small>(opcional)</small></label><input id="f-fecha" name="fecha" type="date"></div>
+            <div class="qnav"><button type="button" class="btn btn--ghost-d" data-prev><span>Atrás</span></button><button type="submit" class="btn btn--gold btn--wa-send"><span>Enviar mi solicitud por WhatsApp</span><svg class="arr" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></svg></button></div>
+          </div>
+          <div class="qdone" id="qDone" hidden>
+            <svg viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="23" pathLength="1"/><path d="M15 27l8 8 15-17" pathLength="1"/></svg>
+            <h3>¡Listo!</h3>
+            <p>Se abrió su WhatsApp. Le respondemos en cuanto lo recibamos.</p>
+            <button type="button" class="btn btn--ghost-d" id="qAgain"><span>Enviar otra solicitud</span></button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 11. PREGUNTAS FRECUENTES ============ -->
+<section class="faq light2" id="preguntas" aria-labelledby="t-faq">
+  <div class="wrap faq__grid">
+    <div class="faq__t">
+      <p class="eyebrow mono reveal">08 · PREGUNTAS</p>
+      <h2 id="t-faq" class="reveal">Antes de escribirnos, lo que casi todos preguntan.</h2>
+    </div>
+    <div class="faq__l">
+      <details class="qa reveal"><summary><span>¿A qué estados llegan?</span><i aria-hidden="true"></i></summary><div class="ans"><div><p>A todos los estados de la República Mexicana.</p></div></div></details>
+      <details class="qa reveal"><summary><span>¿Atienden de noche o en fin de semana?</span><i aria-hidden="true"></i></summary><div class="ans"><div><p>Sí. Atendemos las 24 horas, los 7 días de la semana.</p></div></div></details>
+      <details class="qa reveal"><summary><span>¿Qué unidades manejan?</span><i aria-hidden="true"></i></summary><div class="ans"><div><p>Camionetas Nissan, Sprinter y de 3.5 toneladas; camiones rabón y torton; y tráileres de plataforma, caja seca, lowboy y full.</p></div></div></details>
+      <details class="qa reveal"><summary><span>¿Dónde están sus oficinas?</span><i aria-hidden="true"></i></summary><div class="ans"><div><p>En Querétaro, Ciudad de México y Monterrey.</p></div></div></details>
+      <details class="qa reveal"><summary><span>¿Cómo pido una cotización?</span><i aria-hidden="true"></i></summary><div class="ans"><div><p>Escríbanos por WhatsApp o use el formulario: con origen, destino y tipo de carga armamos su cotización.</p></div></div></details>
+      <details class="qa reveal"><summary><span>¿Y si no sé qué unidad necesito?</span><i aria-hidden="true"></i></summary><div class="ans"><div><p>Cuéntenos qué va a mover y le recomendamos la unidad que conviene.</p></div></div></details>
+      <div class="faq__cta reveal"><a class="btn btn--navy btn--lg mag" data-wa="Hola, tengo una duda antes de cotizar un flete." href="tel:+528129175789"><span>¿Sigue con dudas? Pregúntenos por WhatsApp</span></a></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 12. CTA FINAL ============ -->
+<section class="fin dark" id="contacto" aria-labelledby="t-fin">
+  <div class="fin__bg" aria-hidden="true"><img src="assets/img/012-whatsapp-image-20261201-193734.jpg" alt="" loading="lazy" decoding="async" data-par=".08"></div>
+  <div class="fin__shade" aria-hidden="true"></div>
+  <div class="wrap fin__in">
+    <p class="eyebrow mono reveal">ÚLTIMA PARADA</p>
+    <h2 id="t-fin" class="fin__h" data-fill>SU CARGA YA TIENE RUTA.</h2>
+    <div class="cta-row cta-row--c reveal">
+      <a class="btn btn--gold btn--xl mag" data-wa="Hola, quiero mi cotización para un flete." href="tel:+528129175789"><span>Sí, quiero mi cotización</span><svg class="arr" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+      <a class="btn btn--ghost btn--lg" href="tel:+528129175789"><span>Llamar al 81 2917 5789</span></a>
+    </div>
+  </div>
+  <div class="fin__road" aria-hidden="true"><i></i><svg class="fin__truck" viewBox="0 0 48 24"><use href="#i-truck"/></svg></div>
+</section>
+
+</main>
+
+<!-- ============ PIE ============ -->
+<footer class="foot">
+  <div class="wrap foot__grid">
+    <div class="foot__brand">
+      <span class="seal seal--lg"><img src="assets/logo.png" alt="Logotipo de Fletes Nacionales México" width="96" height="96" loading="lazy"></span>
+      <p><strong>Fletes Nacionales México</strong></p>
+      <p class="mono">Logística · Transporte · Distribución</p>
+      <p class="mono foot__on"><i class="live"></i>Atención 24/7</p>
+    </div>
+    <nav class="foot__nav" aria-label="Pie de página">
+      <p class="mono">NAVEGACIÓN</p>
+      <a href="#ruta">La ruta</a><a href="#servicios">Servicios</a><a href="#flota">Flota</a><a href="#unidades">Unidades reales</a><a href="#maniobras">Maniobras</a><a href="#cotizar">Cotizar</a><a href="#preguntas">Preguntas</a>
+    </nav>
+    <div class="foot__ofi">
+      <p class="mono">OFICINAS</p>
+      <p>Querétaro</p><p>Ciudad de México</p><p>Monterrey</p>
+      <p class="foot__tel"><a href="tel:+528129175789">81 2917 5789</a></p>
+    </div>
+  </div>
+  <div class="tricolor" aria-hidden="true"></div>
+  <p class="foot__c wrap">© 2026 Fletes Nacionales México. Todos los derechos reservados.</p>
+</footer>
+
+<!-- ============ WHATSAPP FLOTANTE ============ -->
+<div class="wa" id="wa">
+  <div class="wa__bubble" id="waBubble" hidden><a data-wa="Hola, vi la página de Fletes Nacionales México y quiero cotizar un flete." href="tel:+528129175789">¿Cotizamos su flete?</a><button type="button" id="waClose" aria-label="Cerrar aviso">×</button></div>
+  <a class="wa__btn" id="waBtn" data-wa="Hola, vi la página de Fletes Nacionales México y quiero cotizar un flete." href="tel:+528129175789" aria-label="Escribir por WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 13.9c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.1.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.1 1.4z"/></svg>
+  </a>
+</div>
+
+<!-- ============ LIGHTBOX ============ -->
+<dialog id="lb" class="lb" aria-label="Galería de unidades">
+  <button class="lb__x" type="button" data-lbx aria-label="Cerrar">×</button>
+  <button class="lb__n lb__n--p" type="button" data-lbp aria-label="Foto anterior">‹</button>
+  <figure><img id="lbImg" alt=""><figcaption class="mono" id="lbCap"></figcaption></figure>
+  <button class="lb__n lb__n--n" type="button" data-lbn aria-label="Foto siguiente">›</button>
+</dialog>
+
+</body>
+</html>
